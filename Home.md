@@ -1,6 +1,6 @@
 #Welcome to the Calendar wiki!
 
-
+# Calendar
 ## Product Description :
 
 _Calendar_ is an android app which will work side by side with Doctor Appointment app to allow a doctor to manage consultations scheduled on the daily basis.
