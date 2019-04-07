@@ -28,5 +28,5 @@ _Sunday_  **9  am - 1 pm**
 ###  Limitations : 
  Works only for Android
 
-###Requirements
+### Requirements
 Android 5.1 (Lollipop) or better
