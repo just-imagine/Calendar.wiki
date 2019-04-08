@@ -32,7 +32,7 @@ _Sunday_  **9  am - 1 pm**
 Android 5.1 (Lollipop) or better
 ## Calendar Application samples
 # Month view
-[[https://github.com/phantom820/repository/just-imagine/Calendaroctocat.png|alt=octocat]]
+[[https://github.com/phantom820/repository/just-imagine/Calendar/wikione.jpeg|alt=octocat]]
 
 
 
