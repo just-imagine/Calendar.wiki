@@ -21,8 +21,11 @@ _Sunday_  **9  am - 1 pm**
 
 ### Features :
  1.Ability view bookings monthly/weekly/daily
+
  2.Ability to block time slots
+
  3.Notification system
+
  4.Ability to cancel bookings
 
 ###  Limitations : 
@@ -30,6 +33,9 @@ _Sunday_  **9  am - 1 pm**
 
 ### Requirements
 Android 5.1 (Lollipop) or better
+
+Internet Connection
+
 ## Calendar Application samples
 # Month view
 ![wikione](https://user-images.githubusercontent.com/47748901/55692122-37abe980-59a5-11e9-8178-d8a28aca6b05.jpeg)
