@@ -32,7 +32,7 @@ _Sunday_  **9  am - 1 pm**
 Android 5.1 (Lollipop) or better
 ## Calendar Application samples
 # Month view
-![](https://drive.google.com/open?id=10ahpqQuivZejIdSJFeJ0pB8Yw6hs3b7v)
+![](https://github.com/just-imagine/Calendar/issues/2#issue-430210745)
 
 
 
