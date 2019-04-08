@@ -7,4 +7,7 @@ The calendar application relies on a database which has stored information about
 
 ![ClientServer](https://user-images.githubusercontent.com/47748901/55692674-74c6aa80-59aa-11e9-96d2-8121a09c428a.png)
  
+## Event-driven
+The calendar application has event driven architecture, the event driven architecture lies in the interaction of the application with user, the calendar has event listeners such as on click listener, on scroll listener which trigger certain app reactions when they occur.
+
 
