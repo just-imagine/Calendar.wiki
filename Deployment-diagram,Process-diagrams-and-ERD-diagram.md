@@ -9,4 +9,4 @@
 ## ERD diagram 
 ![database](https://user-images.githubusercontent.com/47748901/55693370-13eda100-59af-11e9-89f0-2294687edf60.png)
 ## Booking Object Class diagram
-![clientBookingClass](https://user-images.githubusercontent.com/47916559/57213512-583c8300-6fe7-11e9-9f3c-ffc7206e22ed.png)
+![DoctorBookingClass](https://user-images.githubusercontent.com/47916559/57214068-0d236f80-6fe9-11e9-81d4-2f8e44f195fa.png)
