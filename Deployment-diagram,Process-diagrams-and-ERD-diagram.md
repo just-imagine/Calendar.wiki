@@ -10,7 +10,7 @@
 ## CheckOut Process View diagram
 ![CheckOutPrssFlow](https://user-images.githubusercontent.com/47916559/57217186-3eed0400-6ff2-11e9-8ec0-ea3c9dd9c169.png)
 ## Progress Process view diagram
-![Progress](https://user-images.githubusercontent.com/47916559/57218106-c5a2e080-6ff4-11e9-93af-1ade08f7a591.png
+![Progress](https://user-images.githubusercontent.com/47916559/57218106-c5a2e080-6ff4-11e9-93af-1ade08f7a591.png)
 ## WeekView Process view diagram
 
 ## ERD diagram 
