@@ -6,6 +6,13 @@
 ![ProcessSchedule](https://user-images.githubusercontent.com/47748901/55693178-ebb17280-59ad-11e9-8765-843981e6fe4e.png)
 ## Booking Slot Process
 ![ProcessBook](https://user-images.githubusercontent.com/47748901/55693242-5793db00-59ae-11e9-8bb1-b9f8f8bda5ad.png)
+
+## CheckOut Process View diagram
+
+## Progress Process view diagram
+
+## WeekView Process view diagram
+
 ## ERD diagram 
 ![newEntityDiagramOther](https://user-images.githubusercontent.com/47916559/57215207-7f498380-6fec-11e9-806a-652983ef9ec3.png)
 ## Booking Object Class diagram
