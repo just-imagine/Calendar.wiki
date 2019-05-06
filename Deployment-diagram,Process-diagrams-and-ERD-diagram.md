@@ -16,4 +16,4 @@
 ## ERD diagram 
 ![newEntityDiagramOther](https://user-images.githubusercontent.com/47916559/57215207-7f498380-6fec-11e9-806a-652983ef9ec3.png)
 ## Booking Object Class diagram
-![DoctorBookingClass](https://user-images.githubusercontent.com/47916559/57214068-0d236f80-6fe9-11e9-81d4-2f8e44f195fa.png)
+![bookingclassAssync](https://user-images.githubusercontent.com/47916559/57220937-7614e280-6ffd-11e9-91b1-cb2d81940c60.png)
