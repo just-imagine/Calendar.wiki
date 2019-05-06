@@ -7,6 +7,6 @@
 ## Booking Slot Process
 ![ProcessBook](https://user-images.githubusercontent.com/47748901/55693242-5793db00-59ae-11e9-8bb1-b9f8f8bda5ad.png)
 ## ERD diagram 
-![database](https://user-images.githubusercontent.com/47748901/55693370-13eda100-59af-11e9-89f0-2294687edf60.png)
+![newEntityDiagram](https://user-images.githubusercontent.com/47916559/57215105-40b3c900-6fec-11e9-868e-44c035c21ab2.png)
 ## Booking Object Class diagram
 ![DoctorBookingClass](https://user-images.githubusercontent.com/47916559/57214068-0d236f80-6fe9-11e9-81d4-2f8e44f195fa.png)
