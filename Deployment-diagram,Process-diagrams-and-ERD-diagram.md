@@ -8,7 +8,7 @@
 ![ProcessBook](https://user-images.githubusercontent.com/47748901/55693242-5793db00-59ae-11e9-8bb1-b9f8f8bda5ad.png)
 
 ## CheckOut Process View diagram
-
+![CheckOutPrssFlow](https://user-images.githubusercontent.com/47916559/57217186-3eed0400-6ff2-11e9-8ec0-ea3c9dd9c169.png)
 ## Progress Process view diagram
 
 ## WeekView Process view diagram
