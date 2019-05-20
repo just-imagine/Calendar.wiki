@@ -23,21 +23,25 @@ _Sunday_  **9  am - 1 pm**
  1.Ability view bookings monthly/weekly/daily
 
  2.Ability to block time slots
-
- 3.Notification system
+ 
+ 3.Daily Progress Tracking(Doctors side)
 
  4.Ability to cancel bookings
 
-5.Weekly View(Doctor Side)
+ 5.Weekly View(Doctor Side)
 
-6. Daily Progress(Doctor Side)
+ 6.Daily Progress(Doctor Side)
 
-7.Appointment Checkout(Doctor Side)
+ 7.Appointment Checkout(Doctor Side)
 
+ 8.Appointment Editing(Doctor Side)
+ 
 ###  Limitations : 
  Works only for Android
 
+
 ### Requirements
+
 Android 5.1 (Lollipop) or better
 
 Internet Connection
