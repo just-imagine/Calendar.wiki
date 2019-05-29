@@ -15,13 +15,13 @@
 ![sVcViewSlotsProgFlow](https://user-images.githubusercontent.com/47916559/58551202-cbfd3480-820f-11e9-8c5c-096022a2fa3a.png)
 
 ## CheckOut Process View diagram
-![checkoutwith php](https://user-images.githubusercontent.com/47916559/57221109-2b479a80-6ffe-11e9-898a-c27f7026f264.png)
+![Checkout](https://user-images.githubusercontent.com/47916559/58553047-2a2c1680-8214-11e9-854a-15bd61fd0677.png)
 
 ## Progress Process view diagram
-![Progress](https://user-images.githubusercontent.com/47916559/57218106-c5a2e080-6ff4-11e9-93af-1ade08f7a591.png)
+![progress](https://user-images.githubusercontent.com/47916559/58553048-2ac4ad00-8214-11e9-914e-98c1d201245b.png)
 
 ## WeekView Process view diagram
-![weekviewwith php](https://user-images.githubusercontent.com/47916559/57221097-2551b980-6ffe-11e9-9702-b3c2b90b5742.png)
+![weekView](https://user-images.githubusercontent.com/47916559/58553049-2ac4ad00-8214-11e9-83b7-3c8b5aff6c25.png)
 
 ## Editing Slots Process Flow
 ## Progress on Day View Process Flow
