@@ -1,3 +1,33 @@
+# Modified Files Trial_Version 4.0
+## Deployment Diagram
+![sVDeployment](https://user-images.githubusercontent.com/47916559/58551204-cc95cb00-820f-11e9-88b6-64628d0d2cc9.png)
+
+## ERD diagram
+![sVERD](https://user-images.githubusercontent.com/47916559/58551205-cd2e6180-820f-11e9-811d-4a5575c22d34.png)
+
+## Component Diagram _COMING_SOON
+## Class Diagrams
+![sVdClassDiagram](https://user-images.githubusercontent.com/47916559/58551203-cbfd3480-820f-11e9-89b9-fc633ea93570.png)
+
+# Process_Flow Diagrams
+
+## Viewing Slots Day View
+![sVcViewSlotsProgFlow](https://user-images.githubusercontent.com/47916559/58551202-cbfd3480-820f-11e9-8c5c-096022a2fa3a.png)
+
+## CheckOut Process View diagram
+![checkoutwith php](https://user-images.githubusercontent.com/47916559/57221109-2b479a80-6ffe-11e9-898a-c27f7026f264.png)
+
+## Progress Process view diagram
+![Progress](https://user-images.githubusercontent.com/47916559/57218106-c5a2e080-6ff4-11e9-93af-1ade08f7a591.png)
+
+## WeekView Process view diagram
+![weekviewwith php](https://user-images.githubusercontent.com/47916559/57221097-2551b980-6ffe-11e9-9702-b3c2b90b5742.png)
+
+## Editing Slots Process Flow
+## Progress on Day View Process Flow
+## Cancellation Process Flow
+
+# Old Version
 ## Deployment Diagram
 ![Deployment](https://user-images.githubusercontent.com/47916559/57212492-283fb080-6fe4-11e9-91ec-18bf18cbadb8.png)
 ## Component diagram
@@ -12,6 +42,7 @@
 ## Progress Process view diagram
 ![Progress](https://user-images.githubusercontent.com/47916559/57218106-c5a2e080-6ff4-11e9-93af-1ade08f7a591.png)
 ## WeekView Process view diagram
+
 ![weekviewwith php](https://user-images.githubusercontent.com/47916559/57221097-2551b980-6ffe-11e9-9702-b3c2b90b5742.png)
 ## ERD diagram 
 ![newEntityDiagramOther](https://user-images.githubusercontent.com/47916559/57215207-7f498380-6fec-11e9-806a-652983ef9ec3.png)
