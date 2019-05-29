@@ -24,8 +24,12 @@
 ![weekView](https://user-images.githubusercontent.com/47916559/58553049-2ac4ad00-8214-11e9-83b7-3c8b5aff6c25.png)
 
 ## Editing Slots Process Flow
-## Progress on Day View Process Flow
+
+![vSdMoveProgFlow](https://user-images.githubusercontent.com/47916559/58597772-b15fa580-8279-11e9-8d94-25d370b11c1f.png)
+
 ## Cancellation Process Flow
+
+![vSdCancelProgFlow](https://user-images.githubusercontent.com/47916559/58597771-b15fa580-8279-11e9-860c-9ccdd5027e43.png)
 
 # Old Version
 ## Deployment Diagram
