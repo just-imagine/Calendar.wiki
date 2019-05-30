@@ -7,7 +7,7 @@
 
 ## Component Diagram
 
-![ComponentD](https://user-images.githubusercontent.com/47916559/58620702-0de9b180-82c8-11e9-8bea-0cf865292946.png)
+![ComponentDiag](https://user-images.githubusercontent.com/47916559/58620860-6456f000-82c8-11e9-8b38-d463880301e4.png)
 
 ## Class Diagrams
 ![sVdClassDiagram](https://user-images.githubusercontent.com/47916559/58551203-cbfd3480-820f-11e9-89b9-fc633ea93570.png)
