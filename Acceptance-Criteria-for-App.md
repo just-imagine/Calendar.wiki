@@ -1,7 +1,3 @@
-## Modified ACC_CRi
+## ACCEPTANCE CRITERIA
 
-[AcceptanceCriOUpdated.pdf](https://github.com/just-imagine/Doctor_Appointment_Booking/files/3232063/AcceptanceCriOUpdated.pdf)
-
-## Old
-
-AcceptanceCriO.pdf](https://github.com/just-imagine/Doctor_Appointment_Booking/files/3054474/AcceptanceCriO.pdf)
+[AcceptanceCriovDS.pdf](https://github.com/just-imagine/Calendar/files/3236206/AcceptanceCriovDS.pdf)
