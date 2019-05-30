@@ -7,7 +7,7 @@
 
 ## Component Diagram
 
-!## Higher Component diagram
+## Higher Component diagram
 
 ![ComponentDiag](https://user-images.githubusercontent.com/47916559/58620860-6456f000-82c8-11e9-8b38-d463880301e4.png)
 
